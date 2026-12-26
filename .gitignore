@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environnements
+.venv/
+env/
+.conda/
+
+# Données volumineuses
+data/processed/*
+data/raw/*
+*.tif
+*.tiff
+
+# Secrets et identifiants
+.env
+*.json.key
+
+# Système
+.DS_Store
+Thumbs.db
